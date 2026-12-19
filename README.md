@@ -5,7 +5,7 @@ Six objects built from 38 curved parametric surfaces are lit by three different 
 
 **Video demonstration:** https://failiem.lv/f/tyf478ahsbu9mma4
 
-![Scene overview](docs/preview.jpg)
+![Scene overview](preview.jpg)
 
 ## Features
 
@@ -20,7 +20,7 @@ Six objects built from 38 curved parametric surfaces are lit by three different 
 | Interaction | Mouse (ray picking, dragging), keyboard, Dear ImGui control panel, live reload of `scene.json` (F5), screenshots (F12) |
 | Data file | Every object, material, light and the camera is described in `scene.json` |
 
-![Objects, lights and camera animated at the same time](docs/animation.jpg)
+![Objects, lights and camera animated at the same time](animation.jpg)
 
 ## Quick start
 
@@ -101,7 +101,7 @@ Objects in `scene.json` are lists of surface patches. For example, a surface of 
 
 Change a value while the program is running and press **F5** to see the result immediately.
 
-![Wireframe view of the tessellated surfaces](docs/wireframe.jpg)
+![Wireframe view of the tessellated surfaces](wireframe.jpg)
 
 ## Built with
 
