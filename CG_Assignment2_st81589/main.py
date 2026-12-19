@@ -554,6 +554,9 @@ def main():
         if acc >= 0.5:
             app.fps, acc, frames = frames / acc, 0.0, 0
         glfw.poll_events()
+        if 0 in glfw.get_framebuffer_size(window):     # minimised: nothing to draw, aspect would be 0
+            glfw.wait_events_timeout(0.1)
+            continue
         app.update(dt)
         app.render()
         glfw.swap_buffers(window)
